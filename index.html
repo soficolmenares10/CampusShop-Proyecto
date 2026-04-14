@@ -10,69 +10,79 @@
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
 
+<!-- CONTROL MENU -->
 <input type="checkbox" id="menu-toggle">
 
+<!-- SIDEBAR -->
 <aside class="sidebar">
-<label for="menu-toggle">Cerrar</label>
-
 <h2>CampusShop</h2>
 
-<a href="catalogo.html" class="menu active">Todos</a>
-<a href="catalogo.html" class="menu">Abrigos</a>
-<a href="catalogo.html" class="menu">Camisetas</a>
-<a href="catalogo.html" class="menu">Pantalones</a>
+<a href="catalogo.html">Todos</a>
+<a href="catalogo.html">Abrigos</a>
+<a href="catalogo.html">Camisetas</a>
+<a href="catalogo.html">Pantalones</a>
+
 </aside>
 
+<!-- OVERLAY -->
 <label for="menu-toggle" class="overlay"></label>
 
+<!-- HEADER -->
 <header class="header">
-<label for="menu-toggle">☰</label>
+<label for="menu-toggle" class="menu-btn">☰</label>
 <strong>CampusShop</strong>
 <a href="carrito.html">🛒</a>
 </header>
 
-<section class="search">
-<input placeholder="Buscar productos...">
+<!-- BUSCADOR -->
+<section class="container search">
+<input type="text" placeholder="Buscar productos...">
 </section>
 
+<!-- CATEGORÍAS -->
 <section class="categories">
 <div class="cat">Abrigos</div>
 <div class="cat">Camisetas</div>
 <div class="cat">Pantalones</div>
 </section>
 
-<section class="grid">
+<!-- 🔥 PRODUCTOS DESTACADOS -->
+<main class="grid">
 
-<a href="producto.html" class="card">
-<img src="img/p4.jpg">
-<p>Chaqueta</p>
-<p class="price">$120</p>
+<a href="producto1.html" class="card">
+<span class="badge">-20%</span>
+<img src="img/p1.jpg">
+<p>Buzo</p>
+<p class="price">$32 <span class="old">$40</span></p>
 </a>
 
-<a href="producto.html" class="card">
+<a href="producto2.html" class="card">
 <img src="img/p2.jpg">
 <p>Camiseta</p>
 <p class="price">$35</p>
 </a>
 
-<a href="producto.html" class="card">
-<img src="img/p7.jpg">
-<p>Jeans</p>
-<p class="price">$75</p>
+<a href="producto4.html" class="card">
+<span class="badge">-30%</span>
+<img src="img/p4.jpg">
+<p>Chaqueta</p>
+<p class="price">$84 <span class="old">$120</span></p>
 </a>
 
-<a href="producto.html" class="card">
+<a href="producto6.html" class="card">
 <img src="img/p6.jpg">
 <p>Tenis</p>
 <p class="price">$90</p>
 </a>
 
-</section>
+</main>
 
+<!-- NAV INFERIOR -->
 <nav class="bottom-nav">
 <a href="index.html">Inicio</a>
 <a href="catalogo.html">Catálogo</a>

@@ -2,34 +2,100 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Producto</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header class="header">
 <a href="index.html">←</a>
-<strong>Producto</strong>
+<strong>Detalle del producto</strong>
+<a href="carrito.html">🛒</a>
 </header>
 
-<div class="container">
+<!-- IMAGEN -->
+<section class="product-image">
+<img src="img/p1.jpg" alt="Producto">
+</section>
 
-<img src="img/p4.jpg">
+<!-- INFO -->
+<main class="container">
 
-<h2>Chaqueta</h2>
-<p class="price">$120</p>
+<h2 class="product-title">Nombre del producto</h2>
 
-<p style="color:var(--muted)">
-Chaqueta moderna ideal para clima frío. Material resistente y cómodo.
+<p class="price">$00</p>
+
+<p class="product-desc">
+Descripción del producto. Aquí puedes explicar características, uso y beneficios.
 </p>
 
+<!-- 🔥 TALLAS -->
+<h4 class="section-title">Talla</h4>
+
+<div class="options">
+<input type="radio" id="s" name="size">
+<label for="s">S</label>
+
+<input type="radio" id="m" name="size" checked>
+<label for="m">M</label>
+
+<input type="radio" id="l" name="size">
+<label for="l">L</label>
+
+<input type="radio" id="xl" name="size">
+<label for="xl">XL</label>
+</div>
+
+<!-- 🎨 COLORES -->
+<h4 class="section-title">Color</h4>
+
+<div class="colors">
+<input type="radio" id="c1" name="color" checked>
+<label for="c1" class="color black"></label>
+
+<input type="radio" id="c2" name="color">
+<label for="c2" class="color blue"></label>
+
+<input type="radio" id="c3" name="color">
+<label for="c3" class="color red"></label>
+</div>
+
+<!-- BOTÓN -->
 <a href="carrito.html" class="btn">Agregar al carrito</a>
 
+</main>
+
+<!-- RELACIONADOS -->
+<section class="container">
+
+<h3 class="section-title">Productos relacionados</h3>
+
+<div class="grid">
+
+<a href="producto1.html" class="card">
+<img src="img/p2.jpg">
+<p>Camiseta</p>
+<p class="price">$35</p>
+</a>
+
+<a href="producto2.html" class="card">
+<img src="img/p3.jpg">
+<p>Gorra</p>
+<p class="price">$15</p>
+</a>
+
 </div>
+
+</section>
 
 </body>
 </html>

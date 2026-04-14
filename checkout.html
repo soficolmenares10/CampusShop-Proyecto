@@ -2,34 +2,49 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Checkout</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
 </head>
 
 <body>
 
-<div class="container">
+<header class="header">
+<a href="carrito.html">←</a>
+<strong>Checkout</strong>
+</header>
 
-<h2>Checkout</h2>
+<main class="container">
 
-<input class="input" placeholder="Nombre">
+<h3 class="section-title">Información</h3>
+
+<input class="input" placeholder="Nombre completo">
+<input class="input" placeholder="Correo">
 <input class="input" placeholder="Dirección">
 <input class="input" placeholder="Ciudad">
 
-<h3>Método de pago</h3>
+<h3 class="section-title">Método de pago</h3>
 
-<div class="payment">
-<div class="pay active">Visa</div>
-<div class="pay">MasterCard</div>
+<div class="pay-method active">Tarjeta</div>
+<div class="pay-method">Efectivo</div>
+
+<h3 class="section-title">Resumen</h3>
+
+<div class="summary">
+<p>Buzo <span>$40</span></p>
+<p>Camiseta <span>$35</span></p>
+<hr>
+<p class="total">Total <span>$75</span></p>
 </div>
-
-<h3>Total: $120</h3>
 
 <a href="index.html" class="btn">Finalizar compra</a>
 
-</div>
+</main>
 
 </body>
 </html>

@@ -5,25 +5,58 @@
 <title>Carrito</title>
 
 <link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
 </head>
 
 <body>
 
+<header class="header">
+<a href="index.html">←</a>
+<strong>Carrito</strong>
+</header>
+
 <div class="container">
 
-<h2>Carrito</h2>
+<!-- ITEM -->
+<div class="cart-item">
+<img src="img/p1.jpg">
 
-<div class="card">
-<img src="img/p4.jpg">
-<p>Chaqueta</p>
-<p>$120</p>
+<div class="cart-info">
+<p>Buzo</p>
+<span>$40</span>
 </div>
 
-<h3>Total: $120</h3>
+<div class="qty">
+<button>-</button>
+<span>1</span>
+<button>+</button>
+</div>
 
-<a href="checkout.html" class="btn">Ir a pagar</a>
+</div>
 
+<div class="cart-item">
+<img src="img/p2.jpg">
+
+<div class="cart-info">
+<p>Camiseta</p>
+<span>$35</span>
+</div>
+
+<div class="qty">
+<button>-</button>
+<span>1</span>
+<button>+</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- TOTAL -->
+<div class="checkout-bar">
+<p>Total: <strong>$75</strong></p>
+<a href="checkout.html" class="btn">Continuar</a>
 </div>
 
 </body>
