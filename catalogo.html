@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
 <title>Catálogo</title>
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
@@ -10,69 +11,44 @@
 </head>
 <body>
 
-<header>
-<span>←</span>
-<h2>Catálogo</h2>
-<span>🔍</span>
+<input type="checkbox" id="menu-toggle">
+
+<aside class="sidebar">
+<label for="menu-toggle">✕</label>
+
+<input type="checkbox" id="productos-toggle">
+<label class="dropdown" for="productos-toggle">Productos</label>
+
+<div class="submenu">
+<a>Blusas</a><a>Camisetas</a><a>Pantalones</a><a>Accesorios</a>
+</div>
+
+<a href="catalogo.html">Catálogo</a>
+<a href="carrito.html">Carrito</a>
+<a href="perfil.html">Perfil</a>
+<a href="historial.html">Historial</a>
+</aside>
+
+<label for="menu-toggle" class="overlay"></label>
+
+<header class="header">
+<label for="menu-toggle" class="menu-btn">☰</label>
+<h1>Catálogo</h1>
 </header>
 
-<main>
+<main class="grid">
 
-<section class="categorias">
-<div class="categoria">👕 Blusas</div>
-<div class="categoria">👖 Pantalones</div>
-<div class="categoria">👟 Zapatos</div>
-<div class="categoria">🎒 Accesorios</div>
-</section>
-
-<section class="grid">
-
-<div class="card">
-    <img src="img/p1.jpg">
-    <p>Blusa</p>
-    <p>$30</p>
-</div>
-
-<div class="card">
-    <img src="img/p2.jpg">
-    <p>Pantalón</p>
-    <p>$45</p>
-</div>
-
-<div class="card">
-    <img src="img/p3.jpeg">
-    <p>Zapatos</p>
-    <p>$70</p>
-</div>
-
-<div class="card">
-    <img src="img/p4.jpg">
-    <p>Mochila</p>
-    <p>$40</p>
-</div>
-
-<div class="card">
-    <img src="img/p5.jpeg">
-    <p>Camisa</p>
-    <p>$25</p>
-</div>
-
-<div class="card">
-    <img src="img/p6.jpeg">
-    <p>Short</p>
-    <p>$20</p>
-</div>
-
-</section>
+<div class="card"><img src="img/p1.jpg"><p>$90.000</p></div>
+<div class="card"><img src="img/p2.jpg"><p>$40.000</p></div>
+<div class="card"><img src="img/p3.jpg"><p>$25.000</p></div>
+<div class="card"><img src="img/p4.jpg"><p>$150.000</p></div>
+<div class="card"><img src="img/p5.jpg"><p>$70.000</p></div>
+<div class="card"><img src="img/p6.jpg"><p>$180.000</p></div>
+<div class="card"><img src="img/p7.jpg"><p>$120.000</p></div>
+<div class="card"><img src="img/p8.jpg"><p>$60.000</p></div>
+<div class="card"><img src="img/p9.jpg"><p>$100.000</p></div>
+<div class="card"><img src="img/p10.jpg"><p>$50.000</p></div>
 
 </main>
-
-<footer>
-<span>🏠</span>
-<span>🔍</span>
-<span>🛒</span>
-<span>👤</span>
-</footer>
-
 </body>
 </html>

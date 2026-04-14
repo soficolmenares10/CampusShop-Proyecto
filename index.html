@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
 <title>CampusShop</title>
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
@@ -9,101 +10,52 @@
 <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
-<header>
-<span>☰</span>
+
+<input type="checkbox" id="menu-toggle">
+
+<aside class="sidebar">
+<label for="menu-toggle">✕</label>
+
+<input type="checkbox" id="productos-toggle">
+<label class="dropdown" for="productos-toggle">Productos</label>
+
+<div class="submenu">
+<a>Blusas</a>
+<a>Camisetas</a>
+<a>Pantalones</a>
+<a>Accesorios</a>
+</div>
+
+<a href="catalogo.html">Catálogo</a>
+<a href="carrito.html">Carrito</a>
+<a href="perfil.html">Perfil</a>
+<a href="historial.html">Historial</a>
+</aside>
+
+<label for="menu-toggle" class="overlay"></label>
+
+<header class="header">
+<label for="menu-toggle" class="menu-btn">☰</label>
 <h1>CampusShop</h1>
-<span>🛒</span>
 </header>
 
 <main>
-<input class="search" placeholder="Buscar productos...">
 
-<section class="categorias">
-<a href="catalogo.html" class="categoria">👕 Blusas</a>
-<a href="catalogo.html" class="categoria">👖 Pantalones</a>
-<a href="catalogo.html" class="categoria">👟 Zapatos</a>
-<a href="catalogo.html" class="categoria">🎒 Accesorios</a>
+<section class="search">
+<input placeholder="Buscar productos">
 </section>
 
 <section class="grid">
+<div class="card"><img src="img/p1.jpg"><h3>Buzo</h3><p>$90.000</p></div>
 
 <div class="card">
-    <img src="img/p1.jpg" 
-    style="width:100%">
-    <p>Sudadera</p>
-    <p>$50</p>
+<span class="badge">OFERTA</span>
+<img src="img/p2.jpg">
+<p class="old-price">$60.000</p>
+<p class="new-price">$40.000</p>
 </div>
-
-<div class="card">
-    <img src="img/p2.jpg" 
-    style="width:100%">
-    <p>Camiseta</p>
-    <p>$20</p>
-</div>
-
-<div class="card">
-    <img src="img/p3.jpeg" 
-    style="width:100%">
-    <p>Gorra</p>
-    <p>$15</p>
-</div>
-
-<div class="card">
-    <img src="img/p4.jpg" 
-    style="width:100%">
-    <p>Chaqueta</p>
-    <p>$80</p>
-</div>
-
-<div class="card">
-    <img src="img/p5.jpeg" 
-    style="width:100%">
-    <p>Mochila</p>
-    <p>$45</p>
-</div>
-
-<div class="card">
-    <img src="img/p6.jpeg" 
-    style="width:100%">
-    <p>Tenis</p>
-    <p>$70</p>
-</div>
-
-<div class="card">
-    <img src="img/p7.jpeg" 
-    style="width:100%">
-    <p>Pantalón</p>
-    <p>$55</p>
-</div>
-
-<div class="card">
-    <img src="img/p8.jpeg" 
-    style="width:100%">
-    <p>Camisa</p>
-    <p>$35</p>
-</div>
-
-<div class="card">
-    <img src="img/p9.jpeg" 
-    style="width:100%">
-    <p>Buzo</p><p>$60</p>
-</div>
-
-<div class="card">
-    <img src="img/p10.jpeg"
-    style="width:100%">
-    <p>Short</p>
-    <p>$25</p>
-</div>
-
 </section>
-</main>
 
-<footer>
-<span>🏠</span>
-<span>🔍</span>
-<span>🛒</span>
-<span>👤</span>
-</footer>
+</main>
 </body>
 </html>
