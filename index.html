@@ -2,60 +2,83 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CampusShop</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
-<link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
 
 <input type="checkbox" id="menu-toggle">
 
 <aside class="sidebar">
-<label for="menu-toggle">✕</label>
+<label for="menu-toggle">Cerrar</label>
 
-<input type="checkbox" id="productos-toggle">
-<label class="dropdown" for="productos-toggle">Productos</label>
+<h2>CampusShop</h2>
 
-<div class="submenu">
-<a>Blusas</a>
-<a>Camisetas</a>
-<a>Pantalones</a>
-<a>Accesorios</a>
-</div>
-
-<a href="catalogo.html">Catálogo</a>
-<a href="carrito.html">Carrito</a>
-<a href="perfil.html">Perfil</a>
-<a href="historial.html">Historial</a>
+<a href="catalogo.html" class="menu active">Todos</a>
+<a href="catalogo.html" class="menu">Abrigos</a>
+<a href="catalogo.html" class="menu">Camisetas</a>
+<a href="catalogo.html" class="menu">Pantalones</a>
 </aside>
 
 <label for="menu-toggle" class="overlay"></label>
 
 <header class="header">
-<label for="menu-toggle" class="menu-btn">☰</label>
-<h1>CampusShop</h1>
+<label for="menu-toggle">☰</label>
+<strong>CampusShop</strong>
+<a href="carrito.html">🛒</a>
 </header>
 
-<main>
-
 <section class="search">
-<input placeholder="Buscar productos">
+<input placeholder="Buscar productos...">
+</section>
+
+<section class="categories">
+<div class="cat">Abrigos</div>
+<div class="cat">Camisetas</div>
+<div class="cat">Pantalones</div>
 </section>
 
 <section class="grid">
-<div class="card"><img src="img/p1.jpg"><h3>Buzo</h3><p>$90.000</p></div>
 
-<div class="card">
-<span class="badge">OFERTA</span>
+<a href="producto.html" class="card">
+<img src="img/p4.jpg">
+<p>Chaqueta</p>
+<p class="price">$120</p>
+</a>
+
+<a href="producto.html" class="card">
 <img src="img/p2.jpg">
-<p class="old-price">$60.000</p>
-<p class="new-price">$40.000</p>
-</div>
+<p>Camiseta</p>
+<p class="price">$35</p>
+</a>
+
+<a href="producto.html" class="card">
+<img src="img/p7.jpg">
+<p>Jeans</p>
+<p class="price">$75</p>
+</a>
+
+<a href="producto.html" class="card">
+<img src="img/p6.jpg">
+<p>Tenis</p>
+<p class="price">$90</p>
+</a>
+
 </section>
 
-</main>
+<nav class="bottom-nav">
+<a href="index.html">Inicio</a>
+<a href="catalogo.html">Catálogo</a>
+<a href="carrito.html">Carrito</a>
+<a href="perfil.html">Perfil</a>
+</nav>
+
 </body>
 </html>

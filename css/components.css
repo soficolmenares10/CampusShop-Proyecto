@@ -1,0 +1,100 @@
+/* SEARCH */
+.search{
+  padding:16px;
+}
+
+.search input{
+  width:100%;
+  padding:14px;
+  border-radius:20px;
+  border:none;
+  background:var(--light);
+}
+
+/* CATEGORIAS */
+.categories{
+  display:flex;
+  gap:10px;
+  padding:0 16px;
+}
+
+.cat{
+  flex:1;
+  text-align:center;
+  padding:12px;
+  background:var(--light);
+  border-radius:14px;
+  font-size:13px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:10px;
+  border-radius:16px;
+  box-shadow:0 6px 14px rgba(0,0,0,.06);
+}
+
+.card img{
+  height:130px;
+}
+
+/* TEXTO */
+.price{
+  color:var(--primary);
+  font-weight:600;
+}
+
+/* BOTONES */
+.btn{
+  display:block;
+  width:100%;
+  text-align:center;
+  padding:14px;
+  border-radius:20px;
+  background:var(--primary);
+  color:white;
+  margin-top:16px;
+}
+
+/* INPUT */
+.input{
+  width:100%;
+  padding:12px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  margin-bottom:10px;
+}
+
+/* PAGO */
+.payment{
+  display:flex;
+  gap:10px;
+}
+
+.pay{
+  flex:1;
+  padding:12px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  text-align:center;
+}
+
+.pay.active{
+  border:2px solid var(--primary);
+  background:var(--light);
+}
+
+/* SIDEBAR MENU */
+.menu{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px;
+  border-radius:12px;
+  margin-bottom:10px;
+}
+
+.menu.active{
+  background:rgba(255,255,255,.2);
+}

@@ -2,53 +2,56 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width">
 <title>Catálogo</title>
+
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
-<link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
 
-<input type="checkbox" id="menu-toggle">
-
-<aside class="sidebar">
-<label for="menu-toggle">✕</label>
-
-<input type="checkbox" id="productos-toggle">
-<label class="dropdown" for="productos-toggle">Productos</label>
-
-<div class="submenu">
-<a>Blusas</a><a>Camisetas</a><a>Pantalones</a><a>Accesorios</a>
-</div>
-
-<a href="catalogo.html">Catálogo</a>
-<a href="carrito.html">Carrito</a>
-<a href="perfil.html">Perfil</a>
-<a href="historial.html">Historial</a>
-</aside>
-
-<label for="menu-toggle" class="overlay"></label>
-
 <header class="header">
-<label for="menu-toggle" class="menu-btn">☰</label>
-<h1>Catálogo</h1>
+<a href="index.html">←</a>
+<strong>Catálogo</strong>
+<a href="carrito.html">🛒</a>
 </header>
 
-<main class="grid">
+<section class="grid">
 
-<div class="card"><img src="img/p1.jpg"><p>$90.000</p></div>
-<div class="card"><img src="img/p2.jpg"><p>$40.000</p></div>
-<div class="card"><img src="img/p3.jpg"><p>$25.000</p></div>
-<div class="card"><img src="img/p4.jpg"><p>$150.000</p></div>
-<div class="card"><img src="img/p5.jpg"><p>$70.000</p></div>
-<div class="card"><img src="img/p6.jpg"><p>$180.000</p></div>
-<div class="card"><img src="img/p7.jpg"><p>$120.000</p></div>
-<div class="card"><img src="img/p8.jpg"><p>$60.000</p></div>
-<div class="card"><img src="img/p9.jpg"><p>$100.000</p></div>
-<div class="card"><img src="img/p10.jpg"><p>$50.000</p></div>
+<a href="producto.html" class="card">
+<img src="img/p1.jpg"><p>Buzo</p><p class="price">$40</p>
+</a>
 
-</main>
+<a href="producto.html" class="card">
+<img src="img/p2.jpg"><p>Camiseta</p><p class="price">$25</p>
+</a>
+
+<a href="producto.html" class="card">
+<img src="img/p3.jpg"><p>Gorra</p><p class="price">$15</p>
+</a>
+
+<a href="producto.html" class="card">
+<img src="img/p4.jpg"><p>Chaqueta</p><p class="price">$120</p>
+</a>
+
+<a href="producto.html" class="card">
+<img src="img/p5.jpg"><p>Bolso</p><p class="price">$60</p>
+</a>
+
+<a href="producto.html" class="card">
+<img src="img/p6.jpg"><p>Tenis</p><p class="price">$90</p>
+</a>
+
+<a href="producto.html" class="card">
+<img src="img/p7.jpg"><p>Jeans</p><p class="price">$75</p>
+</a>
+
+<a href="producto.html" class="card">
+<img src="img/p8.jpg"><p>Camisa</p><p class="price">$45</p>
+</a>
+
+</section>
+
 </body>
 </html>

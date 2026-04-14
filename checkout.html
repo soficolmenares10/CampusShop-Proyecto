@@ -1,20 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
+<meta charset="UTF-8">
+<title>Checkout</title>
+
 <link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
-<link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
 
-<header class="header"><h1>Checkout</h1></header>
+<div class="container">
 
-<main>
-<input placeholder="Nombre">
-<input placeholder="Dirección">
-<a class="btn">Pagar</a>
-</main>
+<h2>Checkout</h2>
+
+<input class="input" placeholder="Nombre">
+<input class="input" placeholder="Dirección">
+<input class="input" placeholder="Ciudad">
+
+<h3>Método de pago</h3>
+
+<div class="payment">
+<div class="pay active">Visa</div>
+<div class="pay">MasterCard</div>
+</div>
+
+<h3>Total: $120</h3>
+
+<a href="index.html" class="btn">Finalizar compra</a>
+
+</div>
 
 </body>
 </html>
