@@ -2,22 +2,36 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Vacío</title>
-
-<link rel="stylesheet" href="css/base.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="css/components.css">
+<title>Carrito Vacío</title>
+
 </head>
 
 <body>
 
-<div class="container" style="text-align:center;margin-top:100px;">
+<!-- HEADER -->
+<div class="header">
+  <span onclick="history.back()">←</span>
+  Tu Carrito
+</div>
 
-<h2>Carrito vacío</h2>
-<p>No tienes productos</p>
+<!-- CONTENIDO -->
+<div class="contenido">
 
-<a href="catalogo.html" class="btn">Ir al catálogo</a>
+  <div class="icono">
+    <img src="img/carrito vacio.png" alt="f4" width="100px">
+  </div>
+
+  <h2>Tu carrito está vacío :(</h2>
+  <p>Parece que aún no has añadido nada. ¡Explora nuestros productos!</p>
 
 </div>
+
+<!-- BOTÓN -->
+<button class="boton" onclick="window.location.href='catalogo.html'">
+  Explorar Catálogo
+</button>
 
 </body>
 </html>
