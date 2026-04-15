@@ -1,11 +1,28 @@
+/* ===== BASE ===== */
+body{
+  margin:0;
+  background:#e5e7eb;
+  font-family:'Inter', sans-serif;
+}
+
+/* APP CENTRADA */
+.app{
+  width:360px;
+  margin:auto;
+  min-height:100vh;
+  background:#eef2ff;
+  position:relative;
+  overflow:hidden;
+}
+
 /* HEADER */
 .header{
   display:flex;
   justify-content:space-between;
   align-items:center;
-  padding:15px;
-  background:white;
-  border-bottom:1px solid #eee;
+  padding:14px;
+  background:#fff;
+  border-bottom:1px solid #e5e7eb;
 }
 
 /* CONTENEDOR */
@@ -13,12 +30,12 @@
   padding:15px;
 }
 
-/* GRID PRODUCTOS */
+/* GRID */
 .grid{
   display:grid;
   grid-template-columns:repeat(2,1fr);
-  gap:15px;
-  padding:15px;
+  gap:12px;
+  padding:12px;
   margin-bottom:80px;
 }
 
@@ -27,17 +44,12 @@
   position:fixed;
   top:0;
   left:-260px;
-  width:250px;
+  width:260px;
   height:100%;
-  background:white;
+  background:#2e2a8c;
   padding:20px;
-  transition:0.3s;
+  transition:.3s;
   z-index:1000;
-}
-
-.sidebar a{
-  display:block;
-  margin:10px 0;
 }
 
 /* ACTIVAR SIDEBAR */
@@ -45,14 +57,14 @@
   left:0;
 }
 
-/* OVERLAY */
+/* OVERLAY (CIERRA AL TOCAR) */
 .overlay{
   position:fixed;
   inset:0;
   background:rgba(0,0,0,0.3);
   opacity:0;
   pointer-events:none;
-  transition:0.3s;
+  transition:.3s;
   z-index:900;
 }
 
@@ -61,20 +73,14 @@
   pointer-events:auto;
 }
 
-/* BOTÓN MENU */
-.menu-btn{
-  font-size:22px;
-  cursor:pointer;
-}
-
 /* NAV INFERIOR */
 .bottom-nav{
   position:fixed;
   bottom:0;
-  width:100%;
+  width:360px;
   display:flex;
   justify-content:space-around;
-  background:white;
-  padding:12px 0;
-  border-top:1px solid #eee;
+  background:#fff;
+  padding:10px 0;
+  border-top:1px solid #e5e7eb;
 }

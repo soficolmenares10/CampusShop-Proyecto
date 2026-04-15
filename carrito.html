@@ -2,59 +2,251 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Carrito</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Carrito</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
+
+<style>
+
+/* CONTENEDOR GENERAL */
+body{
+  display:flex;
+  justify-content:center;
+  background:#e5e7eb;
+  margin:0;
+}
+
+.app{
+  width:360px;
+  min-height:100vh;
+  background:#eef2ff;
+  display:flex;
+  flex-direction:column;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px;
+  background:#fff;
+  border-bottom:1px solid #ddd;
+}
+
+/* LISTA */
+.container{
+  padding:12px;
+  flex:1;
+}
+
+/* ITEM */
+.cart-item{
+  display:flex;
+  gap:10px;
+  background:#fff;
+  padding:10px;
+  border-radius:16px;
+  margin-bottom:12px;
+  align-items:center;
+}
+
+/* IMAGEN */
+.cart-item img{
+  width:60px;
+  height:60px;
+  object-fit:contain;
+  border-radius:10px;
+  background:#f1f5f9;
+}
+
+/* INFO */
+.cart-info{
+  flex:1;
+}
+
+.cart-info p{
+  font-size:13px;
+  font-weight:600;
+  margin:0;
+}
+
+.cart-info small{
+  color:#6b7280;
+  font-size:11px;
+}
+
+/* CANTIDAD */
+.qty{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  margin-top:5px;
+}
+
+.qty button{
+  width:24px;
+  height:24px;
+  border:none;
+  border-radius:50%;
+  background:#6366f1;
+  color:#fff;
+  font-size:14px;
+}
+
+/* PRECIO */
+.cart-price{
+  text-align:right;
+}
+
+.cart-price p{
+  color:#4f46e5;
+  font-weight:600;
+  margin:0;
+}
+
+/* DELETE */
+.delete{
+  color:#ef4444;
+  font-size:20px;
+  cursor:pointer;
+}
+
+/* RESUMEN */
+.cart-summary{
+  background:#fff;
+  padding:15px;
+  border-top:1px solid #ddd;
+}
+
+.cart-summary .row{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:8px;
+  font-size:14px;
+}
+
+.cart-summary .total{
+  font-weight:bold;
+  font-size:15px;
+}
+
+/* BOTÓN */
+.cart-btn{
+  display:block;
+  text-align:center;
+  background:#4f46e5;
+  color:white;
+  padding:14px;
+  border-radius:12px;
+  margin-top:10px;
+  text-decoration:none;
+}
+
+</style>
+
 </head>
 
 <body>
 
+<div class="app">
+
+<!-- HEADER -->
 <header class="header">
-<a href="index.html">←</a>
-<strong>Carrito</strong>
+<a href="index.html">
+<span class="material-icons">arrow_back</span>
+</a>
+
+<strong>Mi Carrito (2)</strong>
+
+<span></span>
 </header>
 
+<!-- LISTA -->
 <div class="container">
 
+<!-- PRODUCTO 1 -->
 <div class="cart-item">
+
 <img src="img/p1.jpg">
 
 <div class="cart-info">
 <p>Buzo</p>
-<span>$40</span>
-</div>
+<small>Ref: #SKU12345</small>
 
 <div class="qty">
 <button>-</button>
 <span>1</span>
 <button>+</button>
 </div>
+</div>
+
+<div class="cart-price">
+<p>$40.00</p>
+<small>subtotal</small>
+</div>
+
+<span class="material-icons delete">delete</span>
 
 </div>
 
+<!-- PRODUCTO 2 -->
 <div class="cart-item">
+
 <img src="img/p2.jpg">
 
 <div class="cart-info">
 <p>Camiseta</p>
-<span>$35</span>
-</div>
+<small>Ref: #SKU67890</small>
 
 <div class="qty">
 <button>-</button>
 <span>1</span>
 <button>+</button>
 </div>
+</div>
+
+<div class="cart-price">
+<p>$35.00</p>
+<small>subtotal</small>
+</div>
+
+<span class="material-icons delete">delete</span>
 
 </div>
 
 </div>
 
-<div class="checkout-bar">
-<p>Total: <strong>$75</strong></p>
-<a href="checkout.html" class="btn">Continuar</a>
+<!-- RESUMEN -->
+<div class="cart-summary">
+
+<div class="row">
+<p>Subtotal</p>
+<span>$75.00</span>
+</div>
+
+<div class="row">
+<p>Impuestos</p>
+<span>$14.25</span>
+</div>
+
+<div class="row total">
+<p>Total</p>
+<strong>$89.25</strong>
+</div>
+
+<a href="checkout.html" class="cart-btn">
+Proceder al Pago
+</a>
+
+</div>
+
 </div>
 
 </body>

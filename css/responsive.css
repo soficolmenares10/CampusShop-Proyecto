@@ -1,22 +1,23 @@
-/* TABLET */
+/* 🚫 NO CAMBIAR GRID (mantener estilo app) */
 @media(min-width:768px){
-
-.grid{
-  grid-template-columns:repeat(3,1fr);
+  .grid{
+    grid-template-columns:repeat(2,1fr);
+  }
 }
 
-}
-
-/* DESKTOP */
 @media(min-width:1024px){
-
-.grid{
-  grid-template-columns:repeat(4,1fr);
+  .grid{
+    grid-template-columns:repeat(2,1fr);
+  }
 }
 
-.container{
-  max-width:900px;
-  margin:auto;
-}
+/* CENTRAR APP EN PANTALLAS GRANDES */
+@media(min-width:768px){
+  body{
+    justify-content:center;
+  }
 
+  .app{
+    width:360px;
+  }
 }

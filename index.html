@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CampusShop</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
@@ -15,68 +16,145 @@
 
 <body>
 
+<div class="app">
+
 <input type="checkbox" id="menu-toggle">
 
+<!-- SIDEBAR -->
 <aside class="sidebar">
-    <h2>CampusShop</h2>
+  <h2>CampusShop</h2>
 
-    <a href="catalogo.html">Todos</a>
-    <a href="catalogo.html">Abrigos</a>
-    <a href="catalogo.html">Camisetas</a>
-    <a href="catalogo.html">Pantalones</a>
+  <a href="#todo" class="menu-item active">
+    <span class="material-icons">menu</span>
+    Todos los productos
+  </a>
 
+  <a href="#abrigos" class="menu-item">
+    <span class="material-icons">ac_unit</span>
+    Abrigos
+  </a>
+
+  <a href="#camisetas" class="menu-item">
+    <span class="material-icons">checkroom</span>
+    Camisetas
+  </a>
+
+  <a href="#pantalones" class="menu-item">
+    <span class="material-icons">checkroom</span>
+    Pantalones
+  </a>
+
+  <div class="divider"></div>
+
+  <a href="carrito.html" class="menu-item cart">
+    <span class="material-icons">shopping_cart</span>
+    Carrito
+    <span class="badge">2</span>
+  </a>
 </aside>
 
 <label for="menu-toggle" class="overlay"></label>
 
 <!-- HEADER -->
 <header class="header">
-<label for="menu-toggle" class="menu-btn">☰</label>
+
+<label for="menu-toggle" class="menu-btn">
+<span class="material-icons">menu</span>
+</label>
+
 <strong>CampusShop</strong>
-<a href="carrito.html">🛒</a>
+
+<a href="carrito.html" class="cart-icon">
+  <span class="material-icons">shopping_cart</span>
+  <span class="badge">2</span>
+</a>
+
 </header>
 
-<section class="container search">
-<input type="text" placeholder="Buscar productos...">
+<!-- BUSCADOR -->
+<section class="search">
+  <div class="search-box">
+    <span class="material-icons">search</span>
+    <input type="text" placeholder="Buscar productos, marcas...">
+  </div>
 </section>
 
+<!-- CATEGORÍAS -->
+<h3 class="section-title">Categorías Populares</h3>
+
+<div class="categories">
+  <a href="#abrigos" class="cat-card">
+    <span class="material-icons">ac_unit</span>
+    <p>Abrigos</p>
+  </a>
+
+  <a href="#camisetas" class="cat-card">
+    <span class="material-icons">checkroom</span>
+    <p>Camisetas</p>
+  </a>
+
+  <a href="#pantalones" class="cat-card">
+    <span class="material-icons">checkroom</span>
+    <p>Pantalones</p>
+  </a>
+</div>
+
+<!-- PRODUCTOS -->
+<h3 id="abrigos" class="section-title">Novedades para ti</h3>
 
 <main class="grid">
 
-<a href="producto1.html" class="card">
-<span class="badge">-20%</span>
-<img src="img/p1.jpg">
-<p>Buzo</p>
-<p class="price">$32 <span class="old">$40</span></p>
-</a>
+  <div class="card">
+    <img src="img/p4.jpg">
+    <p>Chaqueta de Cuero</p>
+    <p class="price">$120.00</p>
+  </div>
 
-<a href="producto2.html" class="card">
-<img src="img/p2.jpg">
-<p>Camiseta</p>
-<p class="price">$35</p>
-</a>
+  <div class="card">
+    <img src="img/p2.jpg">
+    <p>Camiseta Gráfica</p>
+    <p class="price">$35.00</p>
+  </div>
 
-<a href="producto4.html" class="card">
-<span class="badge">-30%</span>
-<img src="img/p4.jpg">
-<p>Chaqueta</p>
-<p class="price">$84 <span class="old">$120</span></p>
-</a>
+  <div class="card">
+    <img src="img/p7.jpeg">
+    <p>Jeans Clásicos</p>
+    <p class="price">$75.00</p>
+  </div>
 
-<a href="producto6.html" class="card">
-<img src="img/p6.jpeg">
-<p>Tenis</p>
-<p class="price">$90</p>
-</a>
+  <div class="card">
+    <img src="img/p6.jpeg">
+    <p>Zapatillas Retro</p>
+    <p class="price">$90.00</p>
+  </div>
 
 </main>
 
+<!-- NAV -->
 <nav class="bottom-nav">
-<a href="index.html">Inicio</a>
-<a href="catalogo.html">Catálogo</a>
-<a href="carrito.html">Carrito</a>
-<a href="perfil.html">Perfil</a>
+
+<a href="#" class="active">
+<span class="material-icons">home</span>
+</a>
+
+<a href="catalogo.html">
+<span class="material-icons">grid_view</span>
+</a>
+
+<a href="carrito.html">
+<div class="cart-icon">
+<span class="material-icons">shopping_cart</span>
+<span class="badge">2</span>
+</div>
+</a>
+
+<a href="perfil.html">
+<span class="material-icons">person</span>
+</a>
+
 </nav>
+
+</div>
 
 </body>
 </html>

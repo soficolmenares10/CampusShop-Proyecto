@@ -2,29 +2,145 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Historial</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
 <link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
 </head>
 
 <body>
 
+<div class="app">
+
+<!-- HEADER -->
+<header class="header">
+<a href="perfil.html">
+<span class="material-icons">arrow_back</span>
+</a>
+
+<strong>Historial de Pedidos</strong>
+
+<span></span>
+</header>
+
+<!-- CONTENIDO -->
 <div class="container">
 
-<h2>Historial</h2>
+<!-- PEDIDO 1 -->
+<div class="order-card">
 
-<div class="card">
-<p>Orden #1234</p>
-<p>$120</p>
-<p style="color:green;">Entregado</p>
+<div class="order-top">
+<div>
+<p class="order-id">Orden #12345</p>
+<small>15 Oct, 2023</small>
 </div>
 
-<div class="card">
-<p>Orden #1233</p>
-<p>$80</p>
-<p style="color:orange;">En camino</p>
+<strong>$125.50</strong>
 </div>
+
+<div class="order-bottom">
+
+<span class="status delivered">
+<span class="material-icons">check_circle</span>
+Entregado
+</span>
+
+<a href="#" class="detail-btn">
+Ver detalle
+<span class="material-icons">chevron_right</span>
+</a>
+
+</div>
+
+</div>
+
+<!-- PEDIDO 2 -->
+<div class="order-card">
+
+<div class="order-top">
+<div>
+<p class="order-id">Orden #12344</p>
+<small>12 Oct, 2023</small>
+</div>
+
+<strong>$89.99</strong>
+</div>
+
+<div class="order-bottom">
+
+<span class="status shipping">
+<span class="material-icons">local_shipping</span>
+En camino
+</span>
+
+<a href="#" class="detail-btn">
+Ver detalle
+<span class="material-icons">chevron_right</span>
+</a>
+
+</div>
+
+</div>
+
+<!-- PEDIDO 3 -->
+<div class="order-card">
+
+<div class="order-top">
+<div>
+<p class="order-id">Orden #12343</p>
+<small>05 Oct, 2023</small>
+</div>
+
+<strong>$210.00</strong>
+</div>
+
+<div class="order-bottom">
+
+<span class="status canceled">
+<span class="material-icons">cancel</span>
+Cancelado
+</span>
+
+<a href="#" class="detail-btn">
+Ver detalle
+<span class="material-icons">chevron_right</span>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- NAV -->
+<nav class="bottom-nav">
+
+<a href="index.html">
+<span class="material-icons">home</span>
+</a>
+
+<a href="catalogo.html">
+<span class="material-icons">grid_view</span>
+</a>
+
+<a href="carrito.html">
+<span class="material-icons">shopping_cart</span>
+</a>
+
+<a href="historial.html" class="active">
+<span class="material-icons">receipt_long</span>
+</a>
+
+<a href="perfil.html">
+<span class="material-icons">person</span>
+</a>
+
+</nav>
 
 </div>
 

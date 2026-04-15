@@ -2,23 +2,83 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Perfil</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
 <link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
 </head>
 
 <body>
 
-<div class="container">
+<div class="app">
 
-<h2>Mi Perfil</h2>
+<header class="header">
+Perfil
+</header>
 
-<div class="card">Mis pedidos</div>
-<div class="card">Direcciones</div>
-<div class="card">Configuración</div>
+<section class="profile">
 
-<a href="index.html" class="btn">Cerrar sesión</a>
+<div class="profile-avatar">
+<span class="material-icons">person</span>
+</div>
+
+<h2>Sofia Colmenares</h2>
+<p>sofiacolmenares@gmail.com</p>
+
+</section>
+
+<section class="profile-grid">
+
+<a href="historial.html" class="profile-card">
+<span class="material-icons">inventory_2</span>
+<p>Mis Pedidos</p>
+</a>
+
+<a href="#" class="profile-card">
+<span class="material-icons">location_on</span>
+<p>Direcciones</p>
+</a>
+
+<a href="#" class="profile-card">
+<span class="material-icons">settings</span>
+<p>Configuración</p>
+</a>
+
+<a href="#" class="profile-card logout">
+<span class="material-icons">logout</span>
+<p>Cerrar Sesión</p>
+</a>
+
+</section>
+
+<nav class="bottom-nav">
+
+<a href="index.html">
+<span class="material-icons">home</span>
+</a>
+
+<a href="catalogo.html">
+<span class="material-icons">grid_view</span>
+</a>
+
+<a href="carrito.html">
+<span class="material-icons">shopping_cart</span>
+</a>
+
+<a href="#">
+<span class="material-icons">favorite</span>
+</a>
+
+<a href="perfil.html" class="active">
+<span class="material-icons">person</span>
+</a>
+
+</nav>
 
 </div>
 

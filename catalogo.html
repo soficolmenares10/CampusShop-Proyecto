@@ -2,56 +2,146 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Catálogo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
 
+<div class="app"> <!-- 🔥 CLAVE PARA CENTRAR -->
+
+<!-- HEADER -->
 <header class="header">
-<a href="index.html">←</a>
-<strong>Catálogo</strong>
-<a href="carrito.html">🛒</a>
+
+  <a href="index.html">
+    <span class="material-icons">arrow_back</span>
+  </a>
+
+  <strong>Catálogo</strong>
+
+  <!-- CARRITO CON NUMERO -->
+  <div class="cart-icon">
+    <span class="material-icons">shopping_cart</span>
+    <span class="badge">2</span>
+  </div>
+
 </header>
 
+<!-- FILTROS -->
+<div class="filters">
+
+  <button class="filter active">
+    Talla
+    <span class="material-icons">expand_more</span>
+  </button>
+
+  <button class="filter">
+    Color
+    <span class="material-icons">expand_more</span>
+  </button>
+
+  <button class="filter">
+    Precio
+    <span class="material-icons">expand_more</span>
+  </button>
+
+</div>
+
+<!-- GRID -->
 <section class="grid">
 
-<a href="producto.html" class="card">
-<img src="img/p1.jpg"><p>Buzo</p><p class="price">$40</p>
+<!-- 1 -->
+<a href="producto1.html" class="card">
+  <span class="badge red">Oferta</span>
+  <img src="img/p1.jpg">
+  <p>Buzo</p>
+  <p class="price">$40</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
 </a>
 
-<a href="producto.html" class="card">
-<img src="img/p2.jpg"><p>Camiseta</p><p class="price">$25</p>
+<!-- 2 -->
+<a href="producto2.html" class="card">
+  <span class="badge blue">Poco Stock</span>
+  <img src="img/p2.jpg">
+  <p>Camiseta</p>
+  <p class="price">$25</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
 </a>
 
-<a href="producto.html" class="card">
-<img src="img/p3.jpg"><p>Gorra</p><p class="price">$15</p>
+<!-- 3 -->
+<a href="producto3.html" class="card">
+  <img src="img/p3.jpeg">
+  <p>Gorra</p>
+  <p class="price">$15</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
 </a>
 
-<a href="producto.html" class="card">
-<img src="img/p4.jpg"><p>Chaqueta</p><p class="price">$120</p>
+<!-- 4 -->
+<a href="producto4.html" class="card">
+  <span class="badge red">Oferta</span>
+  <img src="img/p4.jpg">
+  <p>Chaqueta</p>
+  <p class="price">$120</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
 </a>
 
-<a href="producto.html" class="card">
-<img src="img/p5.jpg"><p>Bolso</p><p class="price">$60</p>
+<!-- 5 -->
+<a href="producto5.html" class="card">
+  <img src="img/p5.jpeg">
+  <p>Bolso</p>
+  <p class="price">$60</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
 </a>
 
-<a href="producto.html" class="card">
-<img src="img/p6.jpg"><p>Tenis</p><p class="price">$90</p>
+<!-- 6 -->
+<a href="producto6.html" class="card">
+  <span class="badge blue">Poco Stock</span>
+  <img src="img/p6.jpeg">
+  <p>Tenis</p>
+  <p class="price">$90</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
 </a>
 
-<a href="producto.html" class="card">
-<img src="img/p7.jpg"><p>Jeans</p><p class="price">$75</p>
+<!-- 7 -->
+<a href="producto7.html" class="card">
+  <img src="img/p7.jpeg">
+  <p>Jeans</p>
+  <p class="price">$75</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
 </a>
 
-<a href="producto.html" class="card">
-<img src="img/p8.jpg"><p>Camisa</p><p class="price">$45</p>
+<!-- 8 -->
+<a href="producto8.html" class="card">
+  <img src="img/p8.jpeg">
+  <p>Camisa</p>
+  <p class="price">$45</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
 </a>
 
+<a href="producto9.html" class="card">
+  <img src="img/p9.jpeg">
+  <p>Hoodie</p>
+  <p class="price">$52</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
+</a>
+
+<a href="producto10.html" class="card">
+  <img src="img/p10.jpeg">
+  <p>Pantaloneta</p>
+  <p class="price">$35</p>
+  <span class="bag-icon material-icons">shopping_bag</span>
+</a>
 </section>
+
+</div>
 
 </body>
 </html>
