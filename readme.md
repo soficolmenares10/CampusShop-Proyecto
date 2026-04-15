@@ -168,7 +168,8 @@ Debido a errores estructurales, se decidió rehacer el proyecto desde cero para 
 
 Este repositorio corresponde a la versión final optimizada.
 
-![repositorio](img/repositorio.png)
+![repositorio](img/repositorio.png) 
+
 
 ##  Navegación del Proyecto
 
