@@ -145,7 +145,7 @@ El proyecto fue desarrollado bajo el enfoque **mobile-first**, adaptándose a:
 
 ###  Historial
 
-![Historial](img/historial%20de%20pedidos.png)
+![Historial](img/historialdepedidos.png)
 
 ###  Pantalla Vacía
 
